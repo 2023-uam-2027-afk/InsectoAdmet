@@ -1,0 +1,25 @@
+
+name: insectoadmet
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - biopython
+  - rdkit
+  - openbabel
+  - meeko
+  - streamlit
+  - pytest
+  - jupyterlab
+  - ipykernel 
+  - pyyaml
+  - requests
+  - pip:
+      - plip
