@@ -18,8 +18,15 @@ dependencies:
   - streamlit
   - pytest
   - jupyterlab
-  - ipykernel 
+  - ipykernel
   - pyyaml
   - requests
   - pip:
       - plip
+
+# External software:
+# AutoDock Vina v1.2.7
+# Windows executable installed manually at:
+# <conda-environment>/Scripts/vina.exe
+# Verify with: vina --version
+
